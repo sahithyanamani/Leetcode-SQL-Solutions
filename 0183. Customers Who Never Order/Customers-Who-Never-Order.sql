@@ -8,3 +8,5 @@ select name as Customers
 from Customers left join Orders
 on Customers.Id = Orders.CustomerId
 where Orders.Id is null; 
+
+#12.06.2026
